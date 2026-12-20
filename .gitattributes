@@ -1,0 +1,2 @@
+# Keep every byte as published: signatures cover the exact bytes of releases/*.json
+* -text
