@@ -1,0 +1,8 @@
+Miller's Authenticator — chave pública de assinatura das versões (Ed25519)
+
+Chave (32 bytes, base64): brKLwJjDEDZM245jLibu2YbHJPHAaxpORwLhkAyHHOg=
+Impressão digital (SHA-256 dos 32 bytes):
+632f 0b70 b094 615a 7134 b193 96ce 9117 969b 73e5 9c14 5fb3 f1f3 8ce4 4d89 e4b0
+
+A mesma impressão digital aparece em https://millers.com.br/authenticator/security.
+Se as duas não forem iguais, não confie na versão e escreva para millerstech.2fa@gmail.com.
