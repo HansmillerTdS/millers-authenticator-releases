@@ -52,4 +52,4 @@ Sem Node.js: baixe um arquivo do site sem `?v=` (por exemplo
 - Páginas geradas pelo servidor (PHP) e imagens não entram na lista (as imagens são recomprimidas pela CDN).
 - Logo depois de uma versão nova, a CDN pode entregar por alguns minutos um arquivo antigo.
 
-Contato: millerstech.2fa@gmail.com
+Contato: millerstech.dev@gmail.com
